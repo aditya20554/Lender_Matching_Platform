@@ -1,0 +1,71 @@
+# ======================
+# Python / FastAPI
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.env
+.env.*
+venv/
+.venv/
+ENV/
+env/
+*.sqlite3
+
+# ======================
+# Python tooling
+# ======================
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# Database dumps
+# ======================
+*.sql
+*.dump
+
+# ======================
+# Uploaded files
+# ======================
+uploaded_guidelines/
+uploads/
+
+# ======================
+# Node / React / Vite
+# ======================
+node_modules/
+dist/
+build/
+.vite/
+
+# ======================
+# Frontend env
+# ======================
+frontend/.env
+frontend/.env.*
+
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ======================
+# Misc
+# ======================
+*.swp
+*.bak
